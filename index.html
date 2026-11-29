@@ -1302,8 +1302,8 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
   function pay(btn){
     if(!LAST) return; var st=LAST.st, old=btn.textContent;
     btn.disabled=true; btn.textContent='Opening secure checkout…';
-    fetch('https://zrimat-quote.pareekpiyush97.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'pay',name:V.n,email:V.e,currency:CUR,plan:st.plan,addons:Object.keys(st.add),extra_pages:(st.qty.extra_page||0),express:!!st.express,contact:V.p})})
-      .then(function(r){return r.json();}).then(function(j){ if(j&&j.ok&&j.pay_url){ window.location.href=j.pay_url; } else { throw 0; } })
+    fetch('https://zrimat-quote.pareekpiyush97.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'order',name:V.n,email:V.e,currency:CUR,plan:st.plan,addons:Object.keys(st.add),extra_pages:(st.qty.extra_page||0),express:!!st.express,contact:V.p})})
+      .then(function(r){return r.json();}).then(function(j){ if(!j||!j.ok||!j.order_id) throw 0; btn.disabled=false; btn.textContent=old; new Razorpay({key:j.key_id,order_id:j.order_id,amount:j.amount,currency:j.currency,name:"Zrimat",description:"Website booking token (30%)",image:"https://zrimat.com/favicon-192.png",prefill:{name:V.n,email:V.e,contact:V.p},theme:{color:"#6D4AFF"},handler:function(){b.innerHTML='<div class="qb"><div class="qh"><h3 id="qt">Payment received</h3><button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">\u2715</button></div><p style="color:#444">Thank you \u2014 your booking is confirmed. The invoice is on its way to '+esc(V.e)+'.</p></div>';}}).open(); })
       .catch(function(){ btn.disabled=false; btn.textContent='Payment unavailable — try again'; setTimeout(function(){btn.textContent=old;},3000); });
   }
   document.addEventListener('click', function(e){
@@ -1317,5 +1317,6 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
 </script>
 <button type="button" class="qfab" data-quote="growth" aria-label="Get an instant quote"><span class="qfab-i">⚡</span>Get Quote</button>
 <style>.qfab{position:fixed;right:20px;bottom:20px;z-index:300;font:inherit;font-weight:650;font-size:14.5px;letter-spacing:-.01em;color:#fff;background:linear-gradient(135deg,#6D4AFF,#4F46E5);border:0;border-radius:14px;padding:12px 18px 12px 12px;box-shadow:0 10px 24px -8px rgba(109,74,255,.55),0 2px 6px rgba(18,19,43,.18),inset 0 1px 0 rgba(255,255,255,.18);cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s ease}.qfab:hover{transform:translateY(-2px);box-shadow:0 16px 34px -8px rgba(109,74,255,.7),0 3px 8px rgba(18,19,43,.2),inset 0 1px 0 rgba(255,255,255,.22)}.qfab:active{transform:translateY(0)}.qfab-i{display:grid;place-items:center;width:22px;height:22px;border-radius:8px;background:rgba(255,255,255,.18);font-size:13px;line-height:1}.qfab::after{content:"";position:absolute;inset:0;border-radius:14px;box-shadow:0 0 0 0 rgba(109,74,255,.5);animation:qpulse 2.4s ease-out infinite;pointer-events:none}@keyframes qpulse{0%{box-shadow:0 0 0 0 rgba(109,74,255,.5)}70%{box-shadow:0 0 0 12px rgba(109,74,255,0)}100%{box-shadow:0 0 0 0 rgba(109,74,255,0)}}@media(max-width:520px){.qfab{right:14px;bottom:14px;padding:11px 15px 11px 11px;font-size:13.5px}}@media(prefers-reduced-motion:reduce){.qfab::after{animation:none}}</style>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 </body>
 </html>
