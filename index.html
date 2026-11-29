@@ -546,7 +546,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
 <script src="/track.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
+
 
 <div id="prog"></div>
 <header>
@@ -1294,6 +1294,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
     if(f.p.value.trim() && p.length<10){ er.textContent='WhatsApp number looks short — leave it blank or enter 10+ digits.'; return; }
     var st=state(); V.n=n; V.e=em; V.p=f.p.value.trim();
     var q=lines(st);
+    try{ fetch('https://zrimat-quote.pareekpiyush97.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:n,email:em,currency:CUR,plan:st.plan,addons:Object.keys(st.add),extra_pages:(st.qty.extra_page||0),express:!!st.express,company_website:''})}).catch(function(){}); }catch(_){}
     try{ if(window.gtag) gtag('event','generate_lead',{lead_type:'quote_'+st.plan,value:q.total,currency:CUR}); }catch(_){}
     quote(st);
   });
@@ -1307,5 +1308,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
   });
 })();
 </script>
+<button type="button" class="qfab" data-quote="growth" aria-label="Get an instant quote">Get Quote</button>
+<style>.qfab{position:fixed;right:18px;bottom:18px;z-index:300;font:inherit;font-weight:700;font-size:14.5px;color:#fff;background:linear-gradient(96deg,var(--violet),var(--violet-2));border:0;border-radius:999px;padding:13px 20px;box-shadow:0 16px 34px -12px rgba(109,74,255,.7);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:transform .15s ease}.qfab:hover{transform:translateY(-2px)}.qfab::before{content:"⚡";font-size:16px}@media(max-width:520px){.qfab{right:12px;bottom:12px;padding:12px 16px;font-size:13.5px}}</style>
 </body>
 </html>
