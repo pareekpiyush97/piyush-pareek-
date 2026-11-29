@@ -1311,7 +1311,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
     if(!LAST||!(window.jspdf&&window.jspdf.jsPDF)) return;
     var q=LAST.q, st=LAST.st, d=new window.jspdf.jsPDF({unit:'pt',format:'a4'});
     var W=d.internal.pageSize.getWidth(), PH=d.internal.pageSize.getHeight(), M=48, R=W-M, y=M, CW=R-M;
-    var ref='ZRM-'+Date.now().toString(36).toUpperCase(), today=new Date(), valid=new Date(today.getTime()+5*864e5);
+    var ref='ZRM-'+Date.now().toString(36).toUpperCase(), today=new Date(), valid=new Date(today.getTime()+5*864e5); var token=Math.round(q.total*0.3), balance=q.total-token; var SCOPE={starter:['Portfolio / personal-brand website','Work or gallery showcase','About & contact sections','Mobile-first responsive build','WhatsApp enquiry button','Google Business Profile setup'],growth:['Multi-page business website','Lead-capture enquiry forms','WhatsApp enquiry routing','Booking & reminder setup','On-page SEO + social preview cards','Deployment on your domain'],ecom:['Product catalogue with categories','Cart & secure checkout flow','Payment gateway integration','Order & inventory tracking','Customer accounts','Shipping & tax setup'],erp:['Sales & lead pipeline (CRM)','Inventory & order management','Employee & attendance records','Finance & reporting dashboards','Role-based access control','Automation & AI workflows']}, FREEBIES=['Responsive design for mobile, tablet & desktop','Secure contact form & basic security setup','Basic SEO setup','Website deployment & live setup','Free bug fixes for 30 days after launch'];
     function fmt(t){return t.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});}
     function need(h){ if(y+h>PH-M){ d.addPage(); y=M; } }
     function hr(){ d.setDrawColor(225); d.setLineWidth(.7); d.line(M,y,R,y); }
@@ -1329,14 +1329,14 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
     var intro=d.splitTextToSize('Thank you for the opportunity. We are pleased to present this quotation for the design and development of your website.',CW);
     d.text(intro,M,y); y+=intro.length*13+6; d.setTextColor(40);
     head('Scope of Work'); d.setFont('helvetica','normal'); d.setFontSize(10);
-    q.rows.forEach(function(r,i){ var w=d.splitTextToSize((i+1)+'.  '+r.label,CW); need(w.length*13); d.text(w,M+2,y); y+=w.length*13; }); y+=6;
+    var _al=Object.keys(st.add).map(function(id){return ADDONS[id]?ADDONS[id].label:null;}).filter(Boolean); if(st.qty.extra_page>0) _al.unshift('Extra pages ×'+st.qty.extra_page); (SCOPE[st.plan]||[]).concat(_al).forEach(function(lbl,i){ var w=d.splitTextToSize((i+1)+'.  '+lbl,CW); need(w.length*13); d.text(w,M+2,y); y+=w.length*13; }); y+=10; head('Included at No Extra Cost'); d.setFont('helvetica','normal'); d.setFontSize(10); FREEBIES.forEach(function(s){ need(14); d.text('•  '+s,M+2,y); y+=13; }); y+=6;
     head('Pricing'); d.setFont('helvetica','bold'); d.setFontSize(9.5); d.setTextColor(120);
     d.text('Description',M,y); d.text('Amount',R,y,{align:'right'}); y+=6; hr(); y+=14; d.setTextColor(40); d.setFont('helvetica','normal'); d.setFontSize(10);
     q.rows.forEach(function(r){ need(16); d.text(r.label,M,y); d.text(pdfMoney(CUR,r.amount),R,y,{align:'right'}); y+=14; });
     need(24); hr(); y+=16; d.setFont('helvetica','bold'); d.setFontSize(11); d.text('Total Project Cost',M,y); d.text(pdfMoney(CUR,q.total),R,y,{align:'right'}); y+=20;
     head('Payment Terms'); d.setFont('helvetica','normal'); d.setFontSize(10);
-    need(16); d.text('Booking token (30%) — payable now to confirm',M,y); d.text(pdfMoney(CUR,q.token),R,y,{align:'right'}); y+=14;
-    need(16); d.text('Balance (70%) — before the website goes live',M,y); d.text(pdfMoney(CUR,q.balance),R,y,{align:'right'}); y+=16;
+    need(16); d.text('Booking token (30%) — payable now to confirm',M,y); d.text(pdfMoney(CUR,token),R,y,{align:'right'}); y+=14;
+    need(16); d.text('Balance (70%) — before the website goes live',M,y); d.text(pdfMoney(CUR,balance),R,y,{align:'right'}); y+=16;
     head('Project Timeline'); d.setFont('helvetica','normal'); d.setFontSize(10);
     ['Project start: within 24–48 hours of the booking token.','Estimated completion: '+(st.express?'priority 3–5 working days':'5–7 working days')+', subject to timely content & approvals.'].forEach(function(s){ var w=d.splitTextToSize('•  '+s,CW); need(w.length*13); d.text(w,M+2,y); y+=w.length*13+2; }); y+=6;
     head('Client Responsibilities'); d.setFont('helvetica','normal'); d.setFontSize(10);
