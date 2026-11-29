@@ -1249,7 +1249,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
       '<div class="res" style="padding:4px 0"><span class="from">Your estimate</span><b id="qtot">'+money(BASE[V.plan][CUR])+'</b></div>'+
       '<label>Your name<input type="text" name="n" autocomplete="name" required value="'+esc(V.n)+'"></label>'+
       '<label>Email (we send your quotation here)<input type="email" name="e" autocomplete="email" required value="'+esc(V.e)+'"></label>'+
-      '<label>WhatsApp number <small style="font-weight:500;color:var(--muted)">(optional)</small><input type="tel" name="p" inputmode="tel" autocomplete="tel" value="'+esc(V.p)+'"></label>'+
+      '<label>Mobile number<input type="tel" name="p" inputmode="tel" autocomplete="tel" required value="'+esc(V.p)+'"></label>'+
       '<p class="qe" role="alert" id="qe"></p>'+
       '<button class="btn btn-p" type="submit">See my quotation →</button>'+
       '<p class="qn">Payment is non-refundable. Your quotation is emailed to the address above.</p>'+
@@ -1291,7 +1291,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
     var n=f.n.value.trim(), em=f.e.value.trim(), p=f.p.value.replace(/\D/g,'');
     if(!n){ er.textContent='Please enter your name.'; return; }
     if(!EMAIL_RE.test(em)){ er.textContent='Please enter a valid email — your quotation is sent there.'; return; }
-    if(f.p.value.trim() && p.length<10){ er.textContent='WhatsApp number looks short — leave it blank or enter 10+ digits.'; return; }
+    if(p.length<10){ er.textContent='Please enter a valid 10-digit mobile number.'; return; }
     var st=state(); V.n=n; V.e=em; V.p=f.p.value.trim();
     var q=lines(st);
     try{ fetch('https://zrimat-quote.pareekpiyush97.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:n,email:em,currency:CUR,plan:st.plan,addons:Object.keys(st.add),extra_pages:(st.qty.extra_page||0),express:!!st.express,company_website:''})}).catch(function(){}); }catch(_){}
@@ -1302,7 +1302,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
   function pay(btn){
     if(!LAST) return; var st=LAST.st, old=btn.textContent;
     btn.disabled=true; btn.textContent='Opening secure checkout…';
-    fetch('https://zrimat-quote.pareekpiyush97.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'pay',name:V.n,email:V.e,currency:CUR,plan:st.plan,addons:Object.keys(st.add),extra_pages:(st.qty.extra_page||0),express:!!st.express})})
+    fetch('https://zrimat-quote.pareekpiyush97.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'pay',name:V.n,email:V.e,currency:CUR,plan:st.plan,addons:Object.keys(st.add),extra_pages:(st.qty.extra_page||0),express:!!st.express,contact:V.p})})
       .then(function(r){return r.json();}).then(function(j){ if(j&&j.ok&&j.pay_url){ window.location.href=j.pay_url; } else { throw 0; } })
       .catch(function(){ btn.disabled=false; btn.textContent='Payment unavailable — try again'; setTimeout(function(){btn.textContent=old;},3000); });
   }
