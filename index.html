@@ -18,6 +18,10 @@
 <meta name="theme-color" content="#F6F4FF">
 <meta name="author" content="Zrimat">
 <link rel="canonical" href="https://zrimat.com/">
+<link rel="alternate" hreflang="en-in" href="https://zrimat.com/">
+<link rel="alternate" hreflang="en-us" href="https://zrimat.com/">
+<link rel="alternate" hreflang="en" href="https://zrimat.com/">
+<link rel="alternate" hreflang="x-default" href="https://zrimat.com/">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="zrimat-icon-small.png">
@@ -25,6 +29,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Zrimat">
 <meta property="og:locale" content="en_IN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="en_GB">
 <meta property="og:title" content="Website Design, Development &amp; Automation in India | Zrimat">
 <meta property="og:description" content="Website design, development, lead capture, booking and automation for businesses across India, including Bangalore, Delhi and Gurugram.">
 <meta property="og:url" content="https://zrimat.com/">
@@ -84,7 +90,7 @@
 {"@context":"https://schema.org","@type":"WebSite","name":"Zrimat","url":"https://zrimat.com/","publisher":{"@id":"https://zrimat.com/#business"}}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does a website cost in India?","acceptedAnswer":{"@type":"Answer","text":"Zrimat websites start at ₹6,999 for a portfolio site (Starter) and ₹14,999 for a business website that brings enquiries (Growth). E-commerce and ERP / CRM systems are priced on your requirements; use Get My Quote to tell us what you need."}},{"@type":"Question","name":"How long does it take to build a website?","acceptedAnswer":{"@type":"Answer","text":"Most builds go live in days, not months. You book a free call, get a plan and quote, and we build your system."}},{"@type":"Question","name":"Do I own the website after it is built?","acceptedAnswer":{"@type":"Answer","text":"Yes. You own it, and we provide support after launch."}},{"@type":"Question","name":"Can enquiries come straight to my WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every build includes WhatsApp lead capture, so enquiries reach you directly and no lead slips through."}},{"@type":"Question","name":"Do you work with businesses in Bangalore, Delhi and Gurugram?","acceptedAnswer":{"@type":"Answer","text":"Yes. Zrimat is based in Bikaner, Rajasthan and builds for businesses across India, including Bangalore, Delhi NCR and Gurugram. Everything runs over call and WhatsApp."}},{"@type":"Question","name":"Do you build websites for hotels, clinics and real estate businesses?","acceptedAnswer":{"@type":"Answer","text":"Yes. Zrimat has built websites for a heritage hotel, a homeopathy clinic and a real estate business in Rajasthan, and also builds for shops, coaching centres and other local businesses."}},{"@type":"Question","name":"What is WhatsApp automation for a business?","acceptedAnswer":{"@type":"Answer","text":"It connects your website, WhatsApp and a sheet so every enquiry is captured, answered and followed up without typing the same message twice. It is included in the Growth build and can be added to other systems."}},{"@type":"Question","name":"Do you build e-commerce websites and ERP / CRM software?","acceptedAnswer":{"@type":"Answer","text":"Yes. E-commerce sites with catalogue, cart, payment gateway and inventory tracking, and ERP / CRM systems for sales, inventory, attendance and reporting are priced on your requirements."}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much does a website cost in India?","acceptedAnswer":{"@type":"Answer","text":"Zrimat websites start at ₹5,999 for a portfolio site (Starter) and ₹10,999 for a business website that brings enquiries (Growth). E-commerce and ERP / CRM systems are priced on your requirements; use Get My Quote to tell us what you need."}},{"@type":"Question","name":"How long does it take to build a website?","acceptedAnswer":{"@type":"Answer","text":"Most builds go live in days, not months. You book a free call, get a plan and quote, and we build your system."}},{"@type":"Question","name":"Do I own the website after it is built?","acceptedAnswer":{"@type":"Answer","text":"Yes. You own it, and we provide support after launch."}},{"@type":"Question","name":"Can enquiries come straight to my WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every build includes WhatsApp lead capture, so enquiries reach you directly and no lead slips through."}},{"@type":"Question","name":"Do you work with businesses in Bangalore, Delhi and Gurugram?","acceptedAnswer":{"@type":"Answer","text":"Yes. Zrimat is based in Bikaner, Rajasthan and builds for businesses across India, including Bangalore, Delhi NCR and Gurugram. Everything runs over call and WhatsApp."}},{"@type":"Question","name":"Do you build websites for hotels, clinics and real estate businesses?","acceptedAnswer":{"@type":"Answer","text":"Yes. Zrimat has built websites for a heritage hotel, a homeopathy clinic and a real estate business in Rajasthan, and also builds for shops, coaching centres and other local businesses."}},{"@type":"Question","name":"What is WhatsApp automation for a business?","acceptedAnswer":{"@type":"Answer","text":"It connects your website, WhatsApp and a sheet so every enquiry is captured, answered and followed up without typing the same message twice. It is included in the Growth build and can be added to other systems."}},{"@type":"Question","name":"Do you build e-commerce websites and ERP / CRM software?","acceptedAnswer":{"@type":"Answer","text":"Yes. E-commerce sites with catalogue, cart, payment gateway and inventory tracking, and ERP / CRM systems for sales, inventory, attendance and reporting are priced on your requirements."}}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -535,7 +541,7 @@ body::after{content:"";position:fixed;inset:0;z-index:9999;pointer-events:none;o
 }
 .skip{position:absolute;left:-9999px;top:8px;z-index:999;background:#12132B;color:#fff;padding:10px 16px;border-radius:8px;font-weight:700}.skip:focus{left:12px}
 p a:not(.btn):not(.bcard){text-decoration:underline;text-underline-offset:2px}
-button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;padding:0;width:min(520px,calc(100% - 32px));max-height:calc(100dvh - 32px);color:var(--ink);box-shadow:0 40px 90px -30px rgba(18,19,43,.5)}#qd::backdrop{background:rgba(18,19,43,.55);backdrop-filter:blur(3px)}#qd form,#qd .qb{padding:22px;display:grid;gap:14px}#qd h3{margin:0;font-size:20px}#qd p{margin:0;color:var(--muted);font-size:13.5px}#qd .qh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}#qd label{display:grid;gap:6px;font-size:12.5px;font-weight:700}#qd input[type=text],#qd input[type=tel],#qd select{font:inherit;font-size:16px;font-weight:500;padding:11px 12px;border:1px solid var(--line-2);border-radius:10px;background:#fff;color:var(--ink)}#qd input:focus-visible,#qd select:focus-visible,#qd button:focus-visible,#qd a:focus-visible{outline:2px solid var(--violet);outline-offset:2px}#qd fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}#qd legend{font-size:12.5px;font-weight:700;margin-bottom:8px;padding:0}#qd .chk{display:flex;flex-direction:row;align-items:center;gap:10px;font-weight:500;font-size:14px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;cursor:pointer}#qd .chk input{width:18px;height:18px;accent-color:var(--violet);flex:none}#qd .qe{white-space:pre-line;color:#B42318;min-height:0;font-weight:600}#qd .res{text-align:center;padding:8px 0}#qd .res .from{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}#qd .res b{display:block;font-size:36px;margin:4px 0 8px;color:var(--ink)}#qd .qn{font-size:12px}.cur-inr{display:contents}.cur-usd{display:none}html[data-currency="USD"] .cur-usd{display:contents}html[data-currency="USD"] .cur-inr{display:none}.us-only{display:none}html[data-currency="USD"] .us-only{display:inline-block}.paynote{display:none;color:#ff5a5f;font-size:12px;font-weight:600;text-align:center;margin-top:8px}html[data-currency="USD"] .paynote{display:block}</style>
+button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;padding:0;width:min(520px,calc(100% - 32px));max-height:calc(100dvh - 32px);color:var(--ink);box-shadow:0 40px 90px -30px rgba(18,19,43,.5)}#qd::backdrop{background:rgba(18,19,43,.55);backdrop-filter:blur(3px)}#qd form,#qd .qb{padding:22px;display:grid;gap:14px}#qd h3{margin:0;font-size:20px}#qd p{margin:0;color:var(--muted);font-size:13.5px}#qd .qh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}#qd label{display:grid;gap:6px;font-size:12.5px;font-weight:700}#qd input[type=text],#qd input[type=tel],#qd input[type=email],#qd select{font:inherit;font-size:16px;font-weight:500;padding:11px 12px;border:1px solid var(--line-2);border-radius:10px;background:#fff;color:var(--ink)}#qd input:focus-visible,#qd select:focus-visible,#qd button:focus-visible,#qd a:focus-visible{outline:2px solid var(--violet);outline-offset:2px}#qd fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}#qd legend{font-size:12.5px;font-weight:700;margin-bottom:8px;padding:0}#qd .chk{display:flex;flex-direction:row;align-items:center;gap:10px;font-weight:500;font-size:14px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;cursor:pointer}#qd .chk input{width:18px;height:18px;accent-color:var(--violet);flex:none}#qd .qe{white-space:pre-line;color:#B42318;min-height:0;font-weight:600}#qd .res{text-align:center;padding:8px 0}#qd .res .from{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}#qd .res b{display:block;font-size:36px;margin:4px 0 8px;color:var(--ink)}#qd .qn{font-size:12px}.cur-inr{display:contents}.cur-usd,.cur-eur,.cur-intl{display:none}html[data-currency="USD"] .cur-usd,html[data-currency="USD"] .cur-intl{display:contents}html[data-currency="USD"] .cur-inr{display:none}html[data-currency="EUR"] .cur-eur,html[data-currency="EUR"] .cur-intl{display:contents}html[data-currency="EUR"] .cur-inr{display:none}.us-only{display:none}html[data-currency="USD"] .us-only,html[data-currency="EUR"] .us-only{display:inline-block}.paynote{display:none;color:#ff5a5f;font-size:12px;font-weight:600;text-align:center;margin-top:8px}html[data-currency="USD"] .paynote,html[data-currency="EUR"] .paynote{display:block}</style>
 <script src="/tracking.js" defer></script>
 <script src="/track.js" defer></script>
 </head>
@@ -789,14 +795,15 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
       <div>
         <span class="kick">Simple pricing</span>
         <h2 style="margin:14px 0 8px">Choose the right build for you</h2>
-        <p class="lede">Clear starting prices for websites. Bigger systems are quoted on your requirements. Use Get My Quote to tell us what you need.</p>
+        <p class="lede">Clear starting prices for websites. Bigger systems are quoted on your requirements. Use the instant quote to price your exact build.</p>
       </div>
+      <button class="btn btn-p" type="button" data-quote="growth" style="white-space:nowrap">⚡ Get Instant Quote →</button>
     </div>
     <div class="plans">
       <div class="plan rv">
         <h3>Starter</h3>
         <p class="sub">Portfolio &amp; personal brand</p>
-        <div class="price"><span class="from">Starts at</span><span data-price="starter">₹6,999</span><small>one-time · standard build</small></div>
+        <div class="price"><span class="from">Starts at</span><span data-price="starter">₹5,999</span><small>one-time · standard build</small></div>
         <ul>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg> Portfolio website</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg> Work / gallery showcase</li>
@@ -812,7 +819,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
         <span class="pop-tag">★ Most chosen</span>
         <h3>Growth</h3>
         <p class="sub">Business website that brings enquiries</p>
-        <div class="price"><span class="from">Starts at</span><span data-price="growth">₹14,999</span><small>one-time · standard build</small></div>
+        <div class="price"><span class="from">Starts at</span><span data-price="growth">₹10,999</span><small>one-time · standard build</small></div>
         <ul>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg> Multipage business website</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg> Lead capture forms</li>
@@ -827,7 +834,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
       <div class="plan rv">
         <h3>E-commerce</h3>
         <p class="sub">For businesses selling online</p>
-        <div class="price"><span class="cur-inr"><span class="from">Priced on your build</span>Talk to us</span><span class="cur-usd"><span class="from">Starts at</span><span data-price="ecom">$349</span></span><small>depends on catalogue &amp; features</small></div>
+        <div class="price"><span class="cur-inr"><span class="from">Priced on your build</span>Talk to us</span><span class="cur-intl"><span class="from">Starts at</span><span data-price="ecom">$699</span></span><small>depends on catalogue &amp; features</small></div>
         <ul>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg> Product catalogue &amp; categories</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg> Cart &amp; checkout flow</li>
@@ -842,7 +849,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
       <div class="plan rv">
         <h3>ERP / CRM</h3>
         <p class="sub">For teams running daily operations</p>
-        <div class="price"><span class="cur-inr"><span class="from">Priced on your build</span>Talk to us</span><span class="cur-usd"><span class="from">Starts at</span><span data-price="erp">$499</span></span><small>depends on modules &amp; features</small></div>
+        <div class="price"><span class="cur-inr"><span class="from">Priced on your build</span>Talk to us</span><span class="cur-intl"><span class="from">Starts at</span><span data-price="erp">$999</span></span><small>depends on modules &amp; features</small></div>
         <ul>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg> Sales &amp; lead pipeline</li>
           <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg> Inventory &amp; order management</li>
@@ -894,7 +901,7 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
   <div class="wrap" style="max-width:820px">
     <span class="kick">FAQ</span>
     <h2 style="margin:10px 0 22px">Questions businesses ask us</h2>
-    <details class="faq"><summary>How much does a website cost in India?</summary><p>Zrimat websites start at ₹6,999 for a portfolio site (Starter) and ₹14,999 for a business website that brings enquiries (Growth). E-commerce and ERP / CRM systems are priced on your requirements; use Get My Quote to tell us what you need.</p></details><details class="faq"><summary>How long does it take to build a website?</summary><p>Most builds go live in days, not months. You book a free call, get a plan and quote, and we build your system.</p></details><details class="faq"><summary>Do I own the website after it is built?</summary><p>Yes. You own it, and we provide support after launch.</p></details><details class="faq"><summary>Can enquiries come straight to my WhatsApp?</summary><p>Yes. Every build includes WhatsApp lead capture, so enquiries reach you directly and no lead slips through.</p></details><details class="faq"><summary>Do you build websites for hotels, clinics and real estate businesses?</summary><p>Yes. Zrimat has built websites for a heritage hotel, a homeopathy clinic and a real estate business in Rajasthan, and also builds for shops, coaching centres and other local businesses.</p></details><details class="faq"><summary>What is WhatsApp automation for a business?</summary><p>It connects your website, WhatsApp and a sheet so every enquiry is captured, answered and followed up without typing the same message twice. It is included in the Growth build and can be added to other systems.</p></details><details class="faq"><summary>Do you build e-commerce websites and ERP / CRM software?</summary><p>Yes. E-commerce sites with catalogue, cart, payment gateway and inventory tracking, and ERP / CRM systems for sales, inventory, attendance and reporting are priced on your requirements.</p></details><details class="faq"><summary>Do you work with businesses in Bangalore, Delhi and Gurugram?</summary><p>Yes. Zrimat is based in Bikaner, Rajasthan and builds for businesses across India, including Bangalore, Delhi NCR and Gurugram. Everything runs over call and WhatsApp.</p></details>
+    <details class="faq"><summary>How much does a website cost in India?</summary><p>Zrimat websites start at ₹5,999 for a portfolio site (Starter) and ₹10,999 for a business website that brings enquiries (Growth). E-commerce and ERP / CRM systems are priced on your requirements; use Get My Quote to tell us what you need.</p></details><details class="faq"><summary>How long does it take to build a website?</summary><p>Most builds go live in days, not months. You book a free call, get a plan and quote, and we build your system.</p></details><details class="faq"><summary>Do I own the website after it is built?</summary><p>Yes. You own it, and we provide support after launch.</p></details><details class="faq"><summary>Can enquiries come straight to my WhatsApp?</summary><p>Yes. Every build includes WhatsApp lead capture, so enquiries reach you directly and no lead slips through.</p></details><details class="faq"><summary>Do you build websites for hotels, clinics and real estate businesses?</summary><p>Yes. Zrimat has built websites for a heritage hotel, a homeopathy clinic and a real estate business in Rajasthan, and also builds for shops, coaching centres and other local businesses.</p></details><details class="faq"><summary>What is WhatsApp automation for a business?</summary><p>It connects your website, WhatsApp and a sheet so every enquiry is captured, answered and followed up without typing the same message twice. It is included in the Growth build and can be added to other systems.</p></details><details class="faq"><summary>Do you build e-commerce websites and ERP / CRM software?</summary><p>Yes. E-commerce sites with catalogue, cart, payment gateway and inventory tracking, and ERP / CRM systems for sales, inventory, attendance and reporting are priced on your requirements.</p></details><details class="faq"><summary>Do you work with businesses in Bangalore, Delhi and Gurugram?</summary><p>Yes. Zrimat is based in Bikaner, Rajasthan and builds for businesses across India, including Bangalore, Delhi NCR and Gurugram. Everything runs over call and WhatsApp.</p></details>
   </div>
 </section>
 
@@ -1131,85 +1138,174 @@ button.btn{font-family:inherit;cursor:pointer}#qd{border:0;border-radius:18px;pa
 })();
 </script>
 <script>
-/* country-aware pricing — India sees rupees, everywhere else sees dollars.
-   No switch: the currency is decided by where the visitor is and is not offered as a choice.
-   Adding a tier or a currency means adding to PRICES, nothing else. */
+/* Currency by location: India → INR, Europe → EUR, everywhere else → USD.
+   Timezone decides it (not language). Prices live in one table; add a tier or
+   currency by editing PRICES only. */
 (function(){
-  var WA = '918949498980';
-
   var PRICES = {
-    INR: {
-      starter: { show: '₹6,999',  wa: 'Hi Zrimat, I want the Starter portfolio build (₹6,999).' },
-      growth:  { show: '₹14,999', wa: 'Hi Zrimat, I want the Growth business website (₹14,999).' },
-      ecom:    { show: '₹24,999', wa: 'Hi Zrimat, I want an E-commerce store (from ₹24,999).' },
-      erp:     { show: '₹39,999', wa: 'Hi Zrimat, I want an ERP / CRM system (from ₹39,999).' }
-    },
-    USD: {
-      starter: { show: '$99', wa: 'Hi Zrimat, I want the Starter portfolio build (US$99).' },
-      growth:  { show: '$199', wa: 'Hi Zrimat, I want the Growth business website (US$199).' },
-      ecom:    { show: '$349', wa: 'Hi Zrimat, I want an E-commerce store (from US$349).' },
-      erp:     { show: '$499', wa: 'Hi Zrimat, I want an ERP / CRM system (from US$499).' }
-    }
+    INR:{ starter:'₹5,999', growth:'₹10,999', ecom:'₹19,999', erp:'₹24,999' },
+    USD:{ starter:'$99',    growth:'$149',    ecom:'$699',    erp:'$999'    },
+    EUR:{ starter:'€99',    growth:'€129',    ecom:'€649',    erp:'€929'    }
   };
-
-  /* Timezone decides it, not language: language is a preference, timezone is where you are,
-     and India has exactly one timezone. A browser set to en-US inside India is common, and
-     an en-IN browser sitting in the US is not India. Locale is only the fallback for when
-     the timezone cannot be read at all. */
   function detect(){
-    var tz = '';
-    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch(e){}
-    if (tz) return (tz === 'Asia/Kolkata' || tz === 'Asia/Calcutta') ? 'INR' : 'USD';
-
-    var region = '';
-    try {
-      if (window.Intl && Intl.Locale) region = new Intl.Locale(navigator.language).region || '';
-    } catch(e){}
-    if (!region) {
-      var l = (navigator.language || '').split('-');
-      region = l.length > 1 ? l[1].toUpperCase() : '';
+    var tz='';
+    try{ tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''; }catch(e){}
+    if(tz){
+      if(tz==='Asia/Kolkata'||tz==='Asia/Calcutta') return 'INR';
+      if(tz.indexOf('Europe/')===0) return 'EUR';
+      return 'USD';
     }
-    return region === 'IN' ? 'INR' : 'USD';
+    var r='';
+    try{ if(window.Intl&&Intl.Locale) r=new Intl.Locale(navigator.language).region||''; }catch(e){}
+    if(!r){ var l=(navigator.language||'').split('-'); r=l.length>1?l[1].toUpperCase():''; }
+    if(r==='IN') return 'INR';
+    var EU='AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE';
+    if(EU.indexOf(r)>-1) return 'EUR';
+    return 'USD';
   }
-
-  var cur = detect(), set = PRICES[cur];
-  if (!set) return;
-
-  [].slice.call(document.querySelectorAll('[data-price]')).forEach(function(el){
-    var plan = set[el.getAttribute('data-price')];
-    if (plan) el.textContent = plan.show;
-  });
-
-  /* the CTAs carry the price inside the prefilled message, so they follow the currency */
-  [].slice.call(document.querySelectorAll('[data-wa]')).forEach(function(a){
-    var plan = set[a.getAttribute('data-wa')];
-    if (plan) a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(plan.wa);
-  });
-
+  var cur=detect(), set=PRICES[cur];
   document.documentElement.setAttribute('data-currency', cur);
-
-  /* a visitor who used the old switch before it was removed would otherwise be pinned
-     to their old pick forever, with nothing left to change it back */
-  try { localStorage.removeItem('zrimat-currency'); } catch(e){}
+  if(set){
+    [].slice.call(document.querySelectorAll('[data-price]')).forEach(function(el){
+      var v=set[el.getAttribute('data-price')]; if(v) el.textContent=v;
+    });
+  }
+  try{ localStorage.removeItem('zrimat-currency'); }catch(e){}
 })();
 </script>
 <script>
-(function(){var WA="918949498980",d=document.getElementById("qd"),b=document.getElementById("qb"),K="",V={};
-var C={ecom:{t:"E-commerce quote",nm:"e-commerce website",P:[6999,11999,24999],R:[{"c":[2,7],"m":"WhatsApp order buttons and Payment gateway setup cannot be combined. Orders either go through WhatsApp or through online checkout and payment. Please untick one."},{"n":7,"a":[4],"m":"Payment gateway setup needs a Basic store setup (cart and checkout). Please tick Basic store setup or untick Payment gateway setup."},{"n":5,"a":[4],"m":"Premium plugins need a Basic store setup to work with. Please tick Basic store setup or untick Premium plugins."},{"n":8,"a":[2,4],"m":"Delivery & shipping setup needs a way to take orders: WhatsApp order buttons or a Basic store setup. Please tick one of them or untick Delivery & shipping setup."},{"n":2,"a":[0,1,4],"m":"WhatsApp order buttons need products to order. Please tick Product catalogue, Product prices & photos or Basic store setup."},{"n":9,"a":[0,1,4],"m":"Marketing setup needs products to promote. Please tick Product catalogue, Product prices & photos or Basic store setup."},{"n":13,"a":[0,1,4],"m":"Integrations (inventory, CRM, courier) need products to connect. Please tick Product catalogue, Product prices & photos or Basic store setup."},{"n":6,"a":[0,1,2,3,4,5,7,8,9,10,11,12,13,14],"m":"Maintenance & support needs something to maintain. Please tick at least one build option too."}],x:[["Product catalogue with categories",0],["Product prices & photos",0],["WhatsApp order buttons",0],["WhatsApp enquiry buttons",0],["Basic store setup with limited product upload",1],["Premium plugins",1],["Maintenance & support",1],["Payment gateway setup",1],["Delivery & shipping setup",1],["Marketing setup",1],["Business-specific features",2],["Custom workflows & automation",2],["Custom admin dashboard",2],["Integrations (inventory, CRM, courier)",2],["Custom design & user experience",2]]},erp:{t:"ERP / CRM quote",nm:"ERP / CRM system",R:[{"n":4,"a":[0,3],"m":"Accounts & expense reports need billing or payroll data. Please tick Billing / POS or Attendance & payroll."},{"n":6,"a":[0,1,2,3],"m":"Multiple branches needs a module to run across branches. Please tick Billing / POS, Inventory, CRM or Attendance & payroll."},{"n":5,"a":[0,2,8],"m":"WhatsApp automation needs something to automate. Please tick Billing / POS, CRM & lead tracking or Customer portal."},{"n":8,"a":[0,2],"m":"Customer portal needs billing or CRM data to show. Please tick Billing / POS or CRM & lead tracking."},{"n":7,"a":[0,1,2,3,4,5,6,8,9],"m":"Mobile app (PWA) needs a module to put in the app. Please tick at least one module too."},{"n":9,"a":[0,8],"m":"Online payment integration needs billing or a customer portal to collect payments. Please tick Billing / POS or Customer portal."}],P:[12499,21999,39999],x:[["Billing / POS",0],["Inventory & stock",0],["CRM & lead tracking",0],["Attendance & payroll",1],["Accounts & expense reports",1],["WhatsApp automation",1],["Multiple branches",2],["Mobile app (PWA)",2],["Customer portal",1],["Online payment integration",2]]}};
-function inr(n){return "₹"+n.toLocaleString("en-IN")}
-function bad(c,x){var o=[];(c.R||[]).forEach(function(r){if(r.c){if(x.indexOf(r.c[0])>-1&&x.indexOf(r.c[1])>-1)o.push(r.m)}else if(x.indexOf(r.n)>-1&&!r.a.some(function(i){return x.indexOf(i)>-1}))o.push(r.m)});return o}
-function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/"/g,"&quot;").replace(/</g,"&lt;")}
-function form(k){var c=C[k];K=k;b.innerHTML='<form novalidate><div class="qh"><div><h3 id="qt">'+c.t+'</h3><p>Tick what you need. We will confirm the exact price on a free call.</p></div><button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">✕</button></div><label>Your name<input type="text" name="n" autocomplete="name" required value="'+esc(V.n)+'"></label><label>WhatsApp number<input type="tel" name="p" inputmode="tel" autocomplete="tel" required value="'+esc(V.p)+'"></label><label>Business type<input type="text" name="b" placeholder="e.g. clothing store, clinic" value="'+esc(V.b)+'"></label>'+(c.s?'<label>'+c.s[0]+'<select name="s">'+c.s[1].map(function(o,i){return '<option value="'+i+'"'+(+V.s===i?" selected":"")+">"+o+"</option>"}).join("")+"</select></label>":"")+'<fieldset><legend>What do you need</legend>'+c.x.map(function(o,i){return '<label class="chk"><input type="checkbox" name="x" value="'+i+'"'+((V.x||[]).indexOf(i)>-1?" checked":"")+">"+o[0].replace(/&/g,"&amp;")+"</label>"}).join("")+'</fieldset><p class="qe" role="alert" id="qe"></p><button class="btn btn-p" type="submit">'+(c.P?"See my price":"Get my quote")+" →</button></form>"}
-b.addEventListener("submit",function(e){e.preventDefault();var f=e.target.elements,c=C[K],n=f.n.value.trim(),p=f.p.value.replace(/\D/g,""),er=document.getElementById("qe");if(!n||p.length<10){er.textContent="Please enter your name and a 10-digit WhatsApp number.";return}
-var x=[].slice.call(e.target.querySelectorAll("[name=x]:checked")).map(function(i){return+i.value});if(c.P&&!x.length){er.textContent="Please tick at least one option.";return}
-var cf=bad(c,x);if(cf.length){er.textContent=cf.join("\n");return}
-var s=c.s?+f.s.value:0,nm=x.map(function(i){return c.x[i][0]}),t=0;if(c.P){var N=[0,0,0];c.x.forEach(function(o){N[o[1]]++});x.forEach(function(i){var g=c.x[i][1];t+=c.P[g]/N[g]});t=Math.round(t)}
-V={n:n,p:f.p.value,b:f.b.value,s:s,x:x};
-var msg=["Hi Zrimat, I want an "+c.nm+".","Name: "+n,"Phone: "+p,"Business: "+(f.b.value.trim()||"-")].concat(c.s?[c.s[0]+": "+c.s[1][s]]:[],["Requirements: "+(nm.join(", ")||"Basic"),c.P?"Estimate shown: "+inr(t):"Please call me with the exact quote."]).join("\n");
-try{if(window.gtag)gtag("event","generate_lead",{lead_type:"quote_"+K,value:t||undefined,currency:"INR"})}catch(_){}
-b.innerHTML='<div class="qb"><div class="qh"><h3 id="qt">'+(c.P?"Your estimated price":"Your requirements are ready")+'</h3><button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">✕</button></div>'+(c.P?'<div class="res"><span class="from">Estimated price</span><b>'+inr(t)+"</b><p>Based on the "+x.length+" option"+(x.length>1?"s":"")+" you selected.</p></div>":"<p>"+(c.s?c.s[0]+": <strong>"+c.s[1][s]+"</strong><br>":"")+"Requirements: <strong>"+(nm.join(", ").replace(/&/g,"&amp;")||"Basic setup")+"</strong></p>")+'<p class="qn">'+(c.P?"This is an estimate from your selected options. ":"The price depends on these requirements. ")+'The exact price is confirmed on a free call before any work begins.</p><a class="btn btn-p" target="_blank" rel="noopener" href="https://wa.me/'+WA+"?text="+encodeURIComponent(msg)+'">Send on WhatsApp →</a><button type="button" class="btn btn-w" data-edit>Change my answers</button></div>'});
-b.addEventListener("change",function(e){var c=C[K],er=document.getElementById("qe");if(!c||!er||e.target.name!=="x")return;var x=[].slice.call(b.querySelectorAll("[name=x]:checked")).map(function(i){return+i.value}),cf=bad(c,x);er.textContent=cf.join("\n")});
-document.addEventListener("click",function(e){var q=e.target.closest("[data-quote]");if(q){V={};form(q.getAttribute("data-quote"));d.showModal();return}if(!d.open)return;if(e.target===d||e.target.closest("[data-x]"))d.close();else if(e.target.closest("[data-edit]"))form(K)})})();
+/* Instant Quote — base plan + add-ons + timeline, email-gated, Consult + Pay.
+   Currency (INR/USD/EUR) is read from <html data-currency>; the on-screen total
+   is the same table used everywhere. Pay routes to Consult until Razorpay is live. */
+(function(){
+  var WA='918949498980';
+  var CUR=document.documentElement.getAttribute('data-currency')||'INR';
+  var SYM={INR:'₹',USD:'$',EUR:'€'}, LOC={INR:'en-IN',USD:'en-US',EUR:'en-IE'};
+  var d=document.getElementById('qd'), b=document.getElementById('qb'), V={};
+
+  var BASE={
+    starter:{label:'Starter — Portfolio',        INR:5999,  USD:99,  EUR:99},
+    growth: {label:'Growth — Business website',   INR:10999, USD:149, EUR:129},
+    ecom:   {label:'E-commerce store',            INR:19999, USD:699, EUR:649},
+    erp:    {label:'ERP / CRM system',            INR:24999, USD:999, EUR:929}
+  };
+  var ADDONS=[
+    {id:'extra_page', label:'Extra pages',        INR:1500, USD:39,  EUR:35, qty:true},
+    {id:'cart',       label:'Cart + checkout',    INR:8000, USD:179, EUR:169},
+    {id:'gateway',    label:'Payment gateway',    INR:3000, USD:69,  EUR:65},
+    {id:'wa',         label:'WhatsApp automation',INR:5000, USD:109, EUR:99},
+    {id:'ai',         label:'AI automation',      INR:8000, USD:179, EUR:169},
+    {id:'booking',    label:'Booking system',     INR:5000, USD:109, EUR:99},
+    {id:'seo',        label:'SEO setup',          INR:4000, USD:89,  EUR:85},
+    {id:'multilang',  label:'Multi-language',     INR:4000, USD:89,  EUR:85}
+  ];
+  var EXPRESS=1.20;
+
+  function money(n){ return SYM[CUR]+Math.round(n).toLocaleString(LOC[CUR]); }
+  function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;'); }
+  var EMAIL_RE=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function lines(st){
+    var out=[{label:BASE[st.plan].label, amount:BASE[st.plan][CUR]}], sub=out[0].amount;
+    ADDONS.forEach(function(a){
+      var q=a.qty?(st.qty[a.id]||0):(st.add[a.id]?1:0);
+      if(q>0){ var amt=a[CUR]*q; out.push({label:a.qty?a.label+' ×'+q:a.label, amount:amt}); sub+=amt; }
+    });
+    var total=sub;
+    if(st.express){ total=Math.round(sub*EXPRESS); out.push({label:'Express delivery (+20%)', amount:total-sub}); }
+    return {rows:out, total:total};
+  }
+
+  function state(){
+    var plan=b.querySelector('[name=plan]').value;
+    var add={}, qty={};
+    b.querySelectorAll('[name=add]:checked').forEach(function(i){ add[i.value]=1; });
+    var ep=b.querySelector('[name=qty_extra_page]'); if(ep) qty.extra_page=Math.max(0,parseInt(ep.value||0,10)||0);
+    var ex=b.querySelector('[name=timeline]:checked');
+    return {plan:plan, add:add, qty:qty, express:ex&&ex.value==='express'};
+  }
+  function refresh(){ var q=lines(state()); var t=b.querySelector('#qtot'); if(t) t.textContent=money(q.total); }
+
+  function addonRow(a){
+    if(a.qty) return '<label class="chk"><span>'+a.label+'</span>'+
+      '<input type="number" name="qty_'+a.id+'" min="0" step="1" value="0" inputmode="numeric" '+
+      'style="width:64px;height:34px;margin-left:auto;text-align:center;border:1px solid var(--line-2);border-radius:8px;font:inherit"></label>';
+    return '<label class="chk"><input type="checkbox" name="add" value="'+a.id+'">'+a.label+
+      ' <small style="margin-left:auto;color:var(--muted)">+'+money(a[CUR])+'</small></label>';
+  }
+
+  function form(plan){
+    V.plan=plan||V.plan||'growth';
+    var opts=Object.keys(BASE).map(function(k){return '<option value="'+k+'"'+(k===V.plan?' selected':'')+'>'+BASE[k].label+' — from '+money(BASE[k][CUR])+'</option>';}).join('');
+    b.innerHTML='<form novalidate>'+
+      '<div class="qh"><div><h3 id="qt">Instant Quote</h3><p>Pick your build and get a price now. We confirm it on a free call before any work begins.</p></div>'+
+      '<button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">✕</button></div>'+
+      '<label>Plan<select name="plan">'+opts+'</select></label>'+
+      '<fieldset><legend>Add-ons</legend>'+ADDONS.map(addonRow).join('')+'</fieldset>'+
+      '<fieldset><legend>Timeline</legend>'+
+        '<label class="chk"><input type="radio" name="timeline" value="standard" checked> Standard</label>'+
+        '<label class="chk"><input type="radio" name="timeline" value="express"> Express <small style="margin-left:auto;color:var(--muted)">+20%</small></label>'+
+      '</fieldset>'+
+      '<div class="res" style="padding:4px 0"><span class="from">Your estimate</span><b id="qtot">'+money(BASE[V.plan][CUR])+'</b></div>'+
+      '<label>Your name<input type="text" name="n" autocomplete="name" required value="'+esc(V.n)+'"></label>'+
+      '<label>Email (we send your quotation here)<input type="email" name="e" autocomplete="email" required value="'+esc(V.e)+'"></label>'+
+      '<label>WhatsApp number <small style="font-weight:500;color:var(--muted)">(optional)</small><input type="tel" name="p" inputmode="tel" autocomplete="tel" value="'+esc(V.p)+'"></label>'+
+      '<p class="qe" role="alert" id="qe"></p>'+
+      '<button class="btn btn-p" type="submit">See my quotation →</button>'+
+      '<p class="qn">Payment is non-refundable. Your quotation is emailed to the address above.</p>'+
+      '</form>';
+    refresh();
+  }
+
+  function waLink(st,q,approve){
+    var parts=['Hi Zrimat, '+(approve?'I approve this quotation — please send me the secure payment link.':'I want a free 15-min consult on this quotation.'),
+      'Name: '+(V.n||'-'), 'Email: '+(V.e||'-')];
+    if(V.p) parts.push('WhatsApp: '+V.p);
+    parts.push('— '+q.rows.map(function(r){return r.label+': '+money(r.amount);}).join(' | '));
+    parts.push('Total: '+money(q.total)+' ('+CUR+')');
+    return 'https://wa.me/'+WA+'?text='+encodeURIComponent(parts.join('\n'));
+  }
+
+  function quote(st){
+    var q=lines(st);
+    var rows=q.rows.map(function(r){return '<tr><td>'+r.label+'</td><td style="text-align:right;font-weight:600">'+money(r.amount)+'</td></tr>';}).join('');
+    b.innerHTML='<div class="qb">'+
+      '<div class="qh"><h3 id="qt">Your quotation</h3><button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">✕</button></div>'+
+      '<p style="margin:0 0 8px;color:var(--muted);font-size:13px">For '+esc(V.n)+' · '+esc(V.e)+'</p>'+
+      '<table style="width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 6px">'+rows+
+        '<tr><td style="border-top:1px solid var(--line);padding-top:8px;font-weight:700">Estimated total</td>'+
+        '<td style="border-top:1px solid var(--line);padding-top:8px;text-align:right;font-weight:800;font-size:18px">'+money(q.total)+'</td></tr>'+
+      '</table>'+
+      '<p class="qn" style="margin:0 0 12px">This estimate is non-refundable once work begins and is confirmed on a free call first.</p>'+
+      '<a class="btn btn-p" target="_blank" rel="noopener" href="'+waLink(st,q,true)+'">Approve &amp; pay securely →</a>'+
+      '<a class="btn btn-w" target="_blank" rel="noopener" href="'+waLink(st,q,false)+'" style="margin-top:8px">Consult — free 15-min call</a>'+
+      '<button type="button" class="btn btn-w btn-sm" data-edit style="margin-top:8px">Change my answers</button>'+
+      '</div>';
+  }
+
+  b.addEventListener('change', function(e){ if(b.querySelector('form')) refresh(); });
+  b.addEventListener('input',  function(e){ if(e.target.name&&e.target.name.indexOf('qty_')===0) refresh(); });
+  b.addEventListener('submit', function(e){
+    e.preventDefault();
+    var f=e.target.elements, er=document.getElementById('qe');
+    var n=f.n.value.trim(), em=f.e.value.trim(), p=f.p.value.replace(/\D/g,'');
+    if(!n){ er.textContent='Please enter your name.'; return; }
+    if(!EMAIL_RE.test(em)){ er.textContent='Please enter a valid email — your quotation is sent there.'; return; }
+    if(f.p.value.trim() && p.length<10){ er.textContent='WhatsApp number looks short — leave it blank or enter 10+ digits.'; return; }
+    var st=state(); V.n=n; V.e=em; V.p=f.p.value.trim();
+    var q=lines(st);
+    try{ if(window.gtag) gtag('event','generate_lead',{lead_type:'quote_'+st.plan,value:q.total,currency:CUR}); }catch(_){}
+    quote(st);
+  });
+
+  document.addEventListener('click', function(e){
+    var q=e.target.closest('[data-quote]');
+    if(q){ form(q.getAttribute('data-quote')||V.plan||'growth'); d.showModal(); return; }
+    if(!d.open) return;
+    if(e.target===d||e.target.closest('[data-x]')) d.close();
+    else if(e.target.closest('[data-edit]')) form(V.plan);
+  });
+})();
 </script>
 </body>
 </html>
