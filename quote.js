@@ -20,7 +20,7 @@ var cur=(function(){
   }
 return detect();})();
 document.documentElement.setAttribute('data-currency',cur);
-var s=document.createElement('style');s.textContent="#qd,.qfab{--ink:#12132B;--muted:#575B78;--line:#ECEBF5;--line-2:#DEDCEE;--white:#fff;--violet:#6D4AFF;--violet-2:#4F46E5}#qd,#qd *{box-sizing:border-box}#qd{font-family:inherit;line-height:1.45}#qd .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:700;  padding:13px 22px;border-radius:11px;border:1px solid transparent;transition:.22s;white-space:nowrap;  cursor:pointer;font-family:inherit}#qd .btn-p{background:linear-gradient(96deg,var(--violet),var(--violet-2));color:#fff;  box-shadow:0 10px 26px -10px rgba(109,74,255,.75)}#qd .btn-p:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px rgba(109,74,255,.85)}#qd .btn-w{background:var(--white);color:var(--ink);border-color:var(--line-2)}#qd .btn-w:hover{border-color:var(--violet);transform:translateY(-2px)}#qd .btn-sm{padding:10px 18px;font-size:13px;border-radius:9px}#qd{border:0;border-radius:18px;padding:0;width:min(520px,calc(100% - 32px));max-height:calc(100dvh - 32px);color:var(--ink);box-shadow:0 40px 90px -30px rgba(18,19,43,.5)}#qd::backdrop{background:rgba(18,19,43,.55);backdrop-filter:blur(3px)}#qd form,#qd .qb{padding:22px;display:grid;gap:14px}#qd h3{margin:0;font-size:20px}#qd p{margin:0;color:var(--muted);font-size:13.5px}#qd .qh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}#qd label{display:grid;gap:6px;font-size:12.5px;font-weight:700}#qd input[type=text],#qd input[type=tel],#qd input[type=email],#qd select{font:inherit;font-size:16px;font-weight:500;padding:11px 12px;border:1px solid var(--line-2);border-radius:10px;background:#fff;color:var(--ink)}#qd input:focus-visible,#qd select:focus-visible,#qd button:focus-visible,#qd a:focus-visible{outline:2px solid var(--violet);outline-offset:2px}#qd fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}#qd legend{font-size:12.5px;font-weight:700;margin-bottom:8px;padding:0}#qd .chk{display:flex;flex-direction:row;align-items:center;gap:10px;font-weight:500;font-size:14px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;cursor:pointer}#qd .chk input{width:18px;height:18px;accent-color:var(--violet);flex:none}#qd .qe{white-space:pre-line;color:#B42318;min-height:0;font-weight:600}#qd .res{text-align:center;padding:8px 0}#qd .res .from{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}#qd .res b{display:block;font-size:36px;margin:4px 0 8px;color:var(--ink)}#qd .qn{font-size:12px}#qd form,#qd .qb{padding:20px;gap:12px}#qd legend{text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-size:11px;font-weight:800;margin-bottom:10px}#qd fieldset{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px}#qd .chk:hover{border-color:#cfc7ff}#qd .chk:has(input:checked){border-color:var(--violet);background:#f3f0ff}#qd .res{background:linear-gradient(180deg,#f3f0ff,#fdfcff);border:1px solid var(--line-2);border-radius:14px;padding:14px 12px}#qd .res b{font-size:30px}.qfab{position:fixed;right:20px;bottom:20px;z-index:300;font:inherit;font-weight:650;font-size:14.5px;letter-spacing:-.01em;color:#fff;background:linear-gradient(135deg,#6D4AFF,#4F46E5);border:0;border-radius:14px;padding:12px 18px 12px 12px;box-shadow:0 10px 24px -8px rgba(109,74,255,.55),0 2px 6px rgba(18,19,43,.18),inset 0 1px 0 rgba(255,255,255,.18);cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s ease}.qfab:hover{transform:translateY(-2px);box-shadow:0 16px 34px -8px rgba(109,74,255,.7),0 3px 8px rgba(18,19,43,.2),inset 0 1px 0 rgba(255,255,255,.22)}.qfab:active{transform:translateY(0)}.qfab-i{display:grid;place-items:center;width:22px;height:22px;border-radius:8px;background:rgba(255,255,255,.18);font-size:13px;line-height:1}.qfab::after{content:\"\";position:absolute;inset:0;border-radius:14px;box-shadow:0 0 0 0 rgba(109,74,255,.5);animation:qpulse 2.4s ease-out infinite;pointer-events:none}@keyframes qpulse{0%{box-shadow:0 0 0 0 rgba(109,74,255,.5)}70%{box-shadow:0 0 0 12px rgba(109,74,255,0)}100%{box-shadow:0 0 0 0 rgba(109,74,255,0)}}@media(max-width:520px){.qfab{right:14px;bottom:14px;padding:11px 15px 11px 11px;font-size:13.5px}}@media(prefers-reduced-motion:reduce){.qfab::after{animation:none}}"+"#qd{margin:auto;width:min(520px,calc(100vw - 24px));max-width:calc(100vw - 24px);overflow-x:hidden;font-size:15px;line-height:1.45;text-align:left}#qd .qb,#qd form,#qd fieldset,#qd label{min-width:0;max-width:100%}#qd .btn{display:flex;width:100%;white-space:normal;text-align:center;justify-content:center;text-decoration:none;font-size:14px;line-height:1.3;padding:13px 18px}#qd .btn-sm{width:auto;padding:8px 14px}#qd .btn-p{color:#fff!important}#qd .btn-w{color:var(--ink)!important;background:#fff;border:1px solid var(--line-2)}#qd table{min-width:0!important;width:100%;table-layout:auto}#qd td,#qd th{padding:5px 0;border:0;background:none;font-size:14px;line-height:1.4}#qd p{margin:0}#qd select,#qd input{max-width:100%;width:100%}#qd .chk input{width:18px}#qd input[type=number]{width:72px}";document.head.appendChild(s);
+var s=document.createElement('style');s.textContent="#qd{--ink:#0B0D17;--mut:#5B6078;--line:#E7E8F0;--soft:#F6F7FB;--v:#6D4AFF;--v2:#4F46E5;--ok:#12B76A;padding:0;border:0;margin:auto;width:min(880px,calc(100vw - 32px));max-height:calc(100dvh - 32px);border-radius:20px;background:#fff;color:var(--ink);font:14px/1.5 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;box-shadow:0 0 0 1px rgba(11,13,23,.06),0 40px 100px -24px rgba(11,13,23,.45);overflow:auto;-webkit-font-smoothing:antialiased;text-align:left}\n#qd::backdrop{background:rgba(11,13,23,.55);backdrop-filter:blur(4px)}\n#qd *{box-sizing:border-box;margin:0;padding:0;font:inherit;color:inherit;letter-spacing:normal;text-transform:none;border:0;background:none;text-decoration:none;min-width:0;line-height:inherit}\n#qd b,#qd h3,#qd h4{font-weight:700}#qd small{font-size:12px;color:var(--mut)}#qd ol{list-style:none}#qd label{cursor:pointer}\n#qd .qtop{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:3}\n#qd .qlogo{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--v),var(--v2));color:#fff;font-weight:800}\n#qd .qtit{font-weight:700;line-height:1.2}#qd .qsec{font-size:11px;color:var(--mut)}\n#qd .qsteps{display:flex;gap:14px;margin-left:auto;font-size:12px;color:var(--mut)}#qd .qsteps li{display:flex;align-items:center;gap:6px}\n#qd .qsteps i{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);font-style:normal;font-size:11px;font-weight:700}\n#qd .qsteps .on{color:var(--ink);font-weight:700}#qd .qsteps .on i{background:var(--ink);color:#fff;border-color:var(--ink)}#qd .qsteps .done i{background:var(--ok);color:#fff;border-color:var(--ok)}\n#qd .qx{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;border:1px solid var(--line);cursor:pointer;flex:none}#qd .qx:hover{background:var(--soft)}\n#qd .qgrid{display:grid;grid-template-columns:minmax(0,1fr) 300px}\n#qd .qm{padding:20px;display:grid;gap:22px;align-content:start}\n#qd .qa{background:var(--soft);border-left:1px solid var(--line);padding:20px;display:grid;gap:12px;align-content:start}\n#qd .qh4{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:10px}\n#qd .qplans{display:grid;grid-template-columns:1fr 1fr;gap:8px}\n#qd .qp{position:relative;display:grid;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;transition:.15s}\n#qd .qp input{position:absolute;opacity:0;pointer-events:none}#qd .qp:hover{border-color:#cfc7ff}\n#qd .qp:has(input:checked){border-color:var(--v);box-shadow:0 0 0 3px rgba(109,74,255,.14);background:#faf9ff}\n#qd .qp:has(input:focus-visible),#qd .qin:focus-visible,#qd .qbtn:focus-visible,#qd .qx:focus-visible{outline:2px solid var(--v);outline-offset:2px}\n#qd .qlist{display:grid;gap:8px}\n#qd .qrow{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff}\n#qd .qrow small{margin-left:auto}#qd .qrow input[type=checkbox]{width:18px;height:18px;accent-color:var(--v);flex:none}#qd .qrow:has(input:checked){border-color:var(--v);background:#faf9ff}\n#qd .qrow:has(.qnum){flex-wrap:wrap}#qd .qrow .qnum{margin-left:auto;width:72px;height:36px;text-align:center}\n#qd .qfld{display:grid;gap:12px}#qd .qfld label{display:grid;gap:6px;font-size:12.5px;font-weight:600}\n#qd .qin{width:100%;height:44px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:16px;font-weight:500}\n#qd .qchip{display:inline-flex;gap:4px;padding:6px 10px;border-radius:999px;background:#f3f0ff;color:var(--v2);font-size:12.5px;width:fit-content}\n#qd .qrw{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:13.5px}#qd .qrw span{color:var(--mut)}\n#qd .qtl{border-top:1px solid var(--line);margin-top:4px;padding-top:10px;font-size:15px}#qd .qtl span{color:var(--ink);font-weight:700}\n#qd .qtk{color:var(--v2)}#qd .qtk span{color:var(--v2);font-weight:600}\n#qd .qsum{border:1px solid var(--line);border-radius:12px;padding:6px 14px;background:#fff}\n#qd .qnote,#qd .qtrust{font-size:12px;color:var(--mut)}#qd .qwho{font-size:14px}\n#qd .qbig{font-size:34px;font-weight:800;letter-spacing:-.02em}\n#qd .qe{color:#B42318;font-weight:600;white-space:pre-line;font-size:13px}#qd .qe:empty{display:none}\n#qd .qbar{position:sticky;bottom:0;display:flex;align-items:center;gap:16px;padding:12px 20px;background:#fff;border-top:1px solid var(--line);z-index:3}\n#qd .qt{display:grid;line-height:1.2}#qd .qt b{font-size:20px}\n#qd .qbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:46px;padding:0 20px;border-radius:12px;background:linear-gradient(96deg,var(--v),var(--v2));color:#fff!important;font-weight:700;font-size:14px;cursor:pointer;box-shadow:0 10px 24px -10px rgba(109,74,255,.7);text-align:center}\n#qd .qbar .qbtn{width:auto;margin-left:auto}#qd .qbtn[disabled]{opacity:.6;cursor:wait}\n#qd .qbtn2{background:#fff;color:var(--ink)!important;border:1px solid var(--line);box-shadow:none}#qd .qbtn2:hover{border-color:var(--v)}\n#qd .qlink{font-size:13px;color:var(--mut);cursor:pointer;text-align:left}#qd .qlink:hover{color:var(--ink)}\n#qd .qok{place-items:center;text-align:center;padding:48px 24px;gap:12px}#qd .qok .qbtn{width:auto;min-width:160px}\n#qd .qdone{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--ok);color:#fff;font-size:26px}\n@media(max-width:700px){#qd{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:20px 20px 0 0;max-height:94dvh}#qd .qgrid{grid-template-columns:1fr}#qd .qa{border-left:0;border-top:1px solid var(--line)}#qd .qsteps li:not(.on){display:none}#qd .qm,#qd .qa{padding:16px}#qd .qbar{padding:10px 16px}}\n.qfab{position:fixed;right:20px;bottom:20px;z-index:300;font:inherit;font-weight:650;font-size:14.5px;letter-spacing:-.01em;color:#fff;background:linear-gradient(135deg,#6D4AFF,#4F46E5);border:0;border-radius:14px;padding:12px 18px 12px 12px;box-shadow:0 10px 24px -8px rgba(109,74,255,.55),0 2px 6px rgba(18,19,43,.18),inset 0 1px 0 rgba(255,255,255,.18);cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s ease}.qfab:hover{transform:translateY(-2px);box-shadow:0 16px 34px -8px rgba(109,74,255,.7),0 3px 8px rgba(18,19,43,.2),inset 0 1px 0 rgba(255,255,255,.22)}.qfab:active{transform:translateY(0)}.qfab-i{display:grid;place-items:center;width:22px;height:22px;border-radius:8px;background:rgba(255,255,255,.18);font-size:13px;line-height:1}.qfab::after{content:\"\";position:absolute;inset:0;border-radius:14px;box-shadow:0 0 0 0 rgba(109,74,255,.5);animation:qpulse 2.4s ease-out infinite;pointer-events:none}@keyframes qpulse{0%{box-shadow:0 0 0 0 rgba(109,74,255,.5)}70%{box-shadow:0 0 0 12px rgba(109,74,255,0)}100%{box-shadow:0 0 0 0 rgba(109,74,255,0)}}@media(max-width:520px){.qfab{right:14px;bottom:14px;padding:11px 15px 11px 11px;font-size:13.5px}}@media(prefers-reduced-motion:reduce){.qfab::after{animation:none}}";document.head.appendChild(s);
 document.body.insertAdjacentHTML('beforeend','<dialog id="qd" aria-labelledby="qt"><div id="qb"></div></dialog><button type="button" class="qfab" data-quote="growth" aria-label="Get an instant quote"><span class="qfab-i">⚡</span>Get Quote</button>');
 ['https://checkout.razorpay.com/v1/checkout.js','https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js'].forEach(function(u){var t=document.createElement('script');t.src=u;t.async=true;document.head.appendChild(t);});
 })();
@@ -67,43 +67,42 @@ document.body.insertAdjacentHTML('beforeend','<dialog id="qd" aria-labelledby="q
   }
 
   function state(){
-    var plan=b.querySelector('[name=plan]').value;
+    var plan=b.querySelector('[name=plan]:checked').value;
     var add={}, qty={};
     b.querySelectorAll('[name=add]:checked').forEach(function(i){ add[i.value]=1; });
     var ep=b.querySelector('[name=qty_extra_page]'); if(ep) qty.extra_page=Math.max(0,parseInt(ep.value||0,10)||0);
     var ex=b.querySelector('[name=timeline]:checked');
     return {plan:plan, add:add, qty:qty, express:ex&&ex.value==='express'};
   }
-  function refresh(){ var q=lines(state()); var t=b.querySelector('#qtot'); if(t) t.textContent=money(q.total); }
-
-  function addonRow(a){
-    if(a.qty) return '<label class="chk"><span>'+a.label+'</span>'+
-      '<input type="number" name="qty_'+a.id+'" min="0" step="1" value="0" inputmode="numeric" '+
-      'style="width:64px;height:34px;margin-left:auto;text-align:center;border:1px solid var(--line-2);border-radius:8px;font:inherit"></label>';
-    return '<label class="chk"><input type="checkbox" name="add" value="'+a.id+'">'+a.label+
-      ' <small style="margin-left:auto;color:var(--muted)">+'+money(a[CUR])+'</small></label>';
+  function refresh(){
+    var q=lines(state()), s=b.querySelector('#qsum'), t=b.querySelector('#qtot'); if(t) t.textContent=money(q.total);
+    if(s) s.innerHTML=q.rows.map(function(r){return '<div class="qrw"><span>'+esc(r.label)+'</span><b>'+money(r.amount)+'</b></div>';}).join('')+
+      '<div class="qrw qtl"><span>Total</span><b>'+money(q.total)+'</b></div><div class="qrw qtk"><span>Due now · 30% token</span><b>'+money(Math.round(q.total*0.3))+'</b></div>';
   }
 
+  function addonRow(a){
+    if(a.qty) return '<label class="qrow"><span>'+a.label+'</span><small>'+money(a[CUR])+' each</small><input class="qin qnum" type="number" name="qty_'+a.id+'" min="0" step="1" value="0" inputmode="numeric"></label>';
+    return '<label class="qrow"><input type="checkbox" name="add" value="'+a.id+'"><span>'+a.label+'</span><small>+'+money(a[CUR])+'</small></label>';
+  }
+  var STEPS=['Configure','Review','Pay'];
+  function top(n){
+    return '<div class="qtop"><span class="qlogo">Z</span><div><div class="qtit">Zrimat</div><div class="qsec">Secure checkout · Razorpay</div></div><ol class="qsteps">'+
+      STEPS.map(function(t,i){return '<li class="'+(i<n?'done':i===n?'on':'')+'"><i>'+(i<n?'✓':i+1)+'</i>'+t+'</li>';}).join('')+
+      '</ol><button type="button" class="qx" data-x aria-label="Close">✕</button></div>';
+  }
+  function chip(){ return V.design?'<div class="qchip">Selected design · <b>'+esc(V.design)+'</b></div>':''; }
   function form(plan){
     V.plan=plan||V.plan||'growth';
-    var opts=Object.keys(BASE).map(function(k){return '<option value="'+k+'"'+(k===V.plan?' selected':'')+'>'+BASE[k].label+' — from '+money(BASE[k][CUR])+'</option>';}).join('');
-    b.innerHTML='<form novalidate>'+
-      '<div class="qh"><div><h3 id="qt">Instant Quote</h3><p>Pick your build and get a price now. We confirm it on a free call before any work begins.</p></div>'+
-      '<button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">✕</button></div>'+
-      '<label>Plan<select name="plan">'+opts+'</select></label>'+
-      '<fieldset><legend>Add-ons</legend>'+ADDONS.map(addonRow).join('')+'</fieldset>'+
-      '<fieldset><legend>Timeline</legend>'+
-        '<label class="chk"><input type="radio" name="timeline" value="standard" checked> Standard</label>'+
-        '<label class="chk"><input type="radio" name="timeline" value="express"> Express <small style="margin-left:auto;color:var(--muted)">+20%</small></label>'+
-      '</fieldset>'+
-      (V.design?'<p class="qn"><b>Selected design:</b> '+esc(V.design)+'</p>':'')+'<div class="res" style="padding:4px 0"><span class="from">Your estimate</span><b id="qtot">'+money(BASE[V.plan][CUR])+'</b></div>'+
-      '<label>Your name<input type="text" name="n" autocomplete="name" required value="'+esc(V.n)+'"></label>'+
-      '<label>Email (we send your quotation here)<input type="email" name="e" autocomplete="email" required value="'+esc(V.e)+'"></label>'+
-      '<label>Mobile number<input type="tel" name="p" inputmode="tel" autocomplete="tel" required value="'+esc(V.p)+'"></label>'+
-      '<p class="qe" role="alert" id="qe"></p>'+
-      '<button class="btn btn-p" type="submit">See my quotation →</button>'+
-      '<p class="qn">Payment is non-refundable. Your quotation is emailed to the address above.</p>'+
-      '</form>';
+    var plans=Object.keys(BASE).map(function(k){var x=BASE[k];return '<label class="qp"><input type="radio" name="plan" value="'+k+'"'+(k===V.plan?' checked':'')+'><b>'+x.label+'</b><small>from '+money(x[CUR])+'</small></label>';}).join('');
+    b.innerHTML='<form novalidate class="qs">'+top(0)+'<div class="qgrid"><div class="qm">'+chip()+
+      '<section><h4 class="qh4">Plan</h4><div class="qplans">'+plans+'</div></section>'+
+      '<section><h4 class="qh4">Add-ons</h4><div class="qlist">'+ADDONS.map(addonRow).join('')+'</div></section>'+
+      '<section><h4 class="qh4">Timeline</h4><div class="qplans"><label class="qp"><input type="radio" name="timeline" value="standard" checked><b>Standard</b><small>Normal schedule</small></label><label class="qp"><input type="radio" name="timeline" value="express"><b>Express</b><small>+20% · priority</small></label></div></section>'+
+      '<section><h4 class="qh4">Your details</h4><div class="qfld"><label>Name<input class="qin" type="text" name="n" autocomplete="name" required value="'+esc(V.n)+'"></label>'+
+      '<label>Email — your quotation is sent here<input class="qin" type="email" name="e" autocomplete="email" required value="'+esc(V.e)+'"></label>'+
+      '<label>Mobile<input class="qin" type="tel" name="p" inputmode="tel" autocomplete="tel" required value="'+esc(V.p)+'"></label></div><p class="qe" role="alert" id="qe"></p></section>'+
+      '</div><aside class="qa"><h4 class="qh4">Order summary</h4><div id="qsum"></div><p class="qnote">Final price is confirmed on a free call before any work begins. 30% booking token now, balance on completion.</p></aside></div>'+
+      '<div class="qbar"><div class="qt"><small>Estimated total</small><b id="qtot"></b></div><button class="qbtn" type="submit">Review quotation →</button></div></form>';
     refresh();
   }
 
@@ -117,20 +116,19 @@ document.body.insertAdjacentHTML('beforeend','<dialog id="qd" aria-labelledby="q
   }
 
   function quote(st){
-    var q=lines(st); LAST={st:st,q:q};
-    var rows=q.rows.map(function(r){return '<tr><td>'+r.label+'</td><td style="text-align:right;font-weight:600">'+money(r.amount)+'</td></tr>';}).join('');
-    b.innerHTML='<div class="qb">'+
-      '<div class="qh"><h3 id="qt">Your quotation</h3><button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">✕</button></div>'+
-      '<p style="margin:0 0 8px;color:var(--muted);font-size:13px">For '+esc(V.n)+' · '+esc(V.e)+'</p>'+
-      '<table style="width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 6px">'+rows+
-        '<tr><td style="border-top:1px solid var(--line);padding-top:8px;font-weight:700">Estimated total</td>'+
-        '<td style="border-top:1px solid var(--line);padding-top:8px;text-align:right;font-weight:800;font-size:18px">'+money(q.total)+'</td></tr>'+'<tr><td style="padding-top:7px;color:#444">Booking token now (30%)</td><td style="padding-top:7px;text-align:right;font-weight:800;color:#6D4AFF">'+money(Math.round(q.total*0.3))+'</td></tr><tr><td style="color:#888;font-size:12px">Balance on completion</td><td style="text-align:right;color:#888;font-size:12px">'+money(q.total-Math.round(q.total*0.3))+'</td></tr>'+
-      '</table>'+
-      '<p class="qn" style="margin:0 0 12px">This estimate is non-refundable once work begins and is confirmed on a free call first.</p>'+
-      '<button type="button" class="btn btn-p" data-pay>Pay booking token '+money(Math.round(q.total*0.3))+' →</button>'+'<button type="button" class="btn btn-w" data-dl style="margin-top:8px">Show quotation (PDF) ↓</button>'+
-      '<a class="btn btn-w" target="_blank" rel="noopener" href="'+waLink(st,q,false)+'" style="margin-top:8px">Consult — free 15-min call</a>'+
-      '<button type="button" class="btn btn-w btn-sm" data-edit style="margin-top:8px">Change my answers</button>'+
-      '</div>';
+    var q=lines(st); LAST={st:st,q:q}; var tok=Math.round(q.total*0.3);
+    var rows=q.rows.map(function(r){return '<div class="qrw"><span>'+esc(r.label)+'</span><b>'+money(r.amount)+'</b></div>';}).join('');
+    b.innerHTML='<div class="qs">'+top(1)+'<div class="qgrid"><div class="qm">'+
+      '<div><h4 class="qh4">Quotation for</h4><p class="qwho"><b>'+esc(V.n)+'</b><br>'+esc(V.e)+'</p></div>'+chip()+
+      '<section><h4 class="qh4">Scope &amp; pricing</h4><div class="qsum">'+rows+'<div class="qrw qtl"><span>Estimated total</span><b>'+money(q.total)+'</b></div><div class="qrw"><span>Balance on completion</span><b>'+money(q.total-tok)+'</b></div></div></section>'+
+      '<p class="qnote">Non-refundable once work begins. Scope and price are confirmed on a free call first.</p></div>'+
+      '<aside class="qa"><h4 class="qh4">Booking token</h4><div class="qbig">'+money(tok)+'</div><p class="qnote">30% reserves your slot. Pay by UPI, card or netbanking.</p>'+
+      '<p class="qe" role="alert" id="qpe"></p>'+
+      '<button type="button" class="qbtn" data-pay>Pay '+money(tok)+' securely</button>'+
+      '<button type="button" class="qbtn qbtn2" data-dl>Download quotation (PDF)</button>'+
+      '<a class="qbtn qbtn2" target="_blank" rel="noopener" href="'+waLink(st,q,false)+'">Talk first — free 15-min call</a>'+
+      '<button type="button" class="qlink" data-edit>← Change my answers</button>'+
+      '<p class="qtrust">Payments by Razorpay · 256-bit SSL</p></aside></div></div>';
   }
 
   b.addEventListener('change', function(e){ if(b.querySelector('form')) refresh(); });
@@ -149,12 +147,21 @@ document.body.insertAdjacentHTML('beforeend','<dialog id="qd" aria-labelledby="q
     quote(st);
   });
 
+  function note(t){ var e=b.querySelector('#qpe'); if(e) e.textContent=t; }
+  function reopen(){ if(!d.open) d.showModal(); }
   function pay(btn){
-    if(!LAST) return; var st=LAST.st, old=btn.textContent;
+    if(!LAST) return; var st=LAST.st, old=btn.textContent; note('');
     btn.disabled=true; btn.textContent='Opening secure checkout…';
     fetch('https://zrimat-quote.pareekpiyush97.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'order',name:V.n,email:V.e,currency:CUR,plan:st.plan,addons:Object.keys(st.add),extra_pages:(st.qty.extra_page||0),express:!!st.express,contact:V.p})})
-      .then(function(r){return r.json();}).then(function(j){ if(!j||!j.ok||!j.order_id) throw 0; btn.disabled=false; btn.textContent=old; d.close(); new Razorpay({key:j.key_id,order_id:j.order_id,amount:j.amount,currency:j.currency,name:"Zrimat",description:"Website booking token (30%)"+(V.design?" — "+V.design:""),notes:{design:V.design||"",plan:st.plan},image:"https://zrimat.com/favicon-192.png",prefill:{name:V.n,email:V.e,contact:V.p},theme:{color:"#6D4AFF"},handler:function(){d.showModal();b.innerHTML='<div class="qb"><div class="qh"><h3 id="qt">Payment received</h3><button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">\u2715</button></div><p style="color:#444">Thank you \u2014 your booking is confirmed. The invoice is on its way to '+esc(V.e)+'.</p></div>';}}).open(); })
-      .catch(function(){ btn.disabled=false; btn.textContent='Payment unavailable — try again'; setTimeout(function(){btn.textContent=old;},3000); });
+      .then(function(r){return r.json();}).then(function(j){
+        if(!j||!j.ok||!j.order_id) throw 0;
+        btn.disabled=false; btn.textContent=old; d.close();
+        var rz=new Razorpay({key:j.key_id,order_id:j.order_id,amount:j.amount,currency:j.currency,name:"Zrimat",description:"Website booking token (30%)"+(V.design?" — "+V.design:""),notes:{design:V.design||"",plan:st.plan},image:"https://zrimat.com/favicon-192.png",prefill:{name:V.n,email:V.e,contact:V.p},theme:{color:"#6D4AFF"},
+          modal:{ondismiss:reopen},
+          handler:function(){ reopen(); b.innerHTML='<div class="qs">'+top(3)+'<div class="qm qok"><div class="qdone">✓</div><h3>Payment received</h3><p>Your booking is confirmed. The invoice is on its way to '+esc(V.e)+'.</p><button type="button" class="qbtn" data-x>Done</button></div></div>'; }});
+        rz.on('payment.failed',function(){ reopen(); note('Payment failed. No money was taken. Please try again or use another method.'); });
+        rz.open(); })
+      .catch(function(){ btn.disabled=false; btn.textContent=old; note(CUR==='INR'?'Could not open checkout. Please try again.':'International card payments are being enabled. Tap "Talk first" and we will send you a payment link.'); });
   }
   function pdfMoney(cur,n){ n=Math.round(n); var s=cur==='USD'?'$':cur==='EUR'?'€':'Rs. '; return s+n.toLocaleString(cur==='INR'?'en-IN':'en-US'); }
   function dlPDF(){
