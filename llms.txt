@@ -1,24 +1,44 @@
 # Zrimat
 
-> Zrimat is the freelance web design, development and automation practice of Piyush Pareek in Bikaner, Rajasthan, India. It builds hand-coded business websites, lead capture and booking systems, WhatsApp automation and small ERP/CRM tools for local businesses. Standard business websites start at ₹6,999 (Starter) and ₹14,999 (Growth); e-commerce and ERP/CRM are quoted per project.
+> Zrimat is the freelance web design, development and automation practice of Piyush Pareek (based in Bikaner, Rajasthan), serving businesses across India (Bangalore, Delhi NCR, Gurugram) and international clients. It builds hand-coded business websites, lead capture and booking systems, WhatsApp automation and small ERP/CRM tools. Zrimat is a freelance practice, not a registered company.
 
-## Main pages
-- [Home](https://zrimat.com/): services, pricing plans, FAQs and recent client work
-- [Blog](https://zrimat.com/blog.html): guides for Bikaner business owners
+## Pricing (one-time, final price depends on requirements)
+- Starter (portfolio website): from ₹5,999 / $99 / €99
+- Growth (business website): from ₹10,999 / $149 / €129
+- E-commerce: from ₹19,999 / $699 / €649
+- ERP / CRM: from ₹24,999 / $999 / €929
+- Instant quote and online payment (30% booking token) on https://zrimat.com/
+
+## Services
+- [Business websites](https://zrimat.com/business-websites.html): clinics, institutes, hotels, shops, service companies
+- [Portfolio websites](https://zrimat.com/portfolio-websites.html): personal brand sites
+- [WhatsApp automation](https://zrimat.com/whatsapp-automation.html)
+- [Automation and AI](https://zrimat.com/automation-ai.html)
+- [Booking systems](https://zrimat.com/booking-system.html)
+- [Local SEO](https://zrimat.com/local-seo.html)
+
+## City pages
+- [Website designer in Bangalore](https://zrimat.com/website-designer-bangalore.html)
+- [Website designer in Delhi](https://zrimat.com/website-designer-delhi.html)
+- [Website development in Gurgaon](https://zrimat.com/website-development-gurgaon.html)
 
 ## Guides
-- [Web designer in Bikaner: how to choose](https://zrimat.com/blog/web-designer-in-bikaner.html)
-- [Website design cost in Bikaner](https://zrimat.com/blog/website-cost-bikaner.html)
-- [Get customer enquiries on WhatsApp from your website](https://zrimat.com/blog/whatsapp-enquiries-from-website.html)
-- [Google Business Profile setup guide (India)](https://zrimat.com/blog/google-business-profile-setup-india.html)
+- [Blog index](https://zrimat.com/blog.html)
+- [Do I need a website? (India)](https://zrimat.com/blog/does-my-business-need-a-website-india.html)
+- [Website for small business in India](https://zrimat.com/blog/website-for-small-business-india.html)
+- [WhatsApp automation for business in India](https://zrimat.com/blog/whatsapp-automation-for-business-india.html)
+- [WhatsApp Business app vs API](https://zrimat.com/blog/whatsapp-business-app-vs-api.html)
+- [WhatsApp enquiries from your website](https://zrimat.com/blog/whatsapp-enquiries-from-website.html)
+- [Google Business Profile setup (India)](https://zrimat.com/blog/google-business-profile-setup-india.html)
 - [Hotel website for direct bookings](https://zrimat.com/blog/hotel-website-direct-bookings.html)
 - [Clinic website for more patient enquiries](https://zrimat.com/blog/clinic-website-more-patient-enquiries.html)
-- [WhatsApp Business app vs API](https://zrimat.com/blog/whatsapp-business-app-vs-api.html)
 - [Local business website checklist](https://zrimat.com/blog/local-business-website-checklist.html)
 - [Website vs Instagram for business](https://zrimat.com/blog/website-vs-instagram-for-business.html)
-- [Bikaner me website banwane ka kharcha (Hinglish)](https://zrimat.com/blog/bikaner-me-website-banwane-ka-kharcha.html)
-- [Business ke liye website kaise banaye (Hinglish)](https://zrimat.com/blog/business-ke-liye-website-kaise-banaye.html)
-- [Google Business Profile kaise banaye (Hinglish)](https://zrimat.com/blog/google-business-profile-kaise-banaye.html)
+- [Web designer in Bikaner](https://zrimat.com/blog/web-designer-in-bikaner.html)
+- [Website cost in Bikaner](https://zrimat.com/blog/website-cost-bikaner.html)
+- Hinglish: [Bikaner me website kharcha](https://zrimat.com/blog/bikaner-me-website-banwane-ka-kharcha.html), [Business ke liye website](https://zrimat.com/blog/business-ke-liye-website-kaise-banaye.html), [Google Business Profile kaise banaye](https://zrimat.com/blog/google-business-profile-kaise-banaye.html)
 
 ## Contact
-- WhatsApp enquiries via the buttons on https://zrimat.com/
+- Email: support@zrimat.com
+- Phone/WhatsApp: +91 89494 98980
+- Site: https://zrimat.com/
