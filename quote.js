@@ -96,7 +96,7 @@ document.body.insertAdjacentHTML('beforeend','<dialog id="qd" aria-labelledby="q
         '<label class="chk"><input type="radio" name="timeline" value="standard" checked> Standard</label>'+
         '<label class="chk"><input type="radio" name="timeline" value="express"> Express <small style="margin-left:auto;color:var(--muted)">+20%</small></label>'+
       '</fieldset>'+
-      '<div class="res" style="padding:4px 0"><span class="from">Your estimate</span><b id="qtot">'+money(BASE[V.plan][CUR])+'</b></div>'+
+      (V.design?'<p class="qn"><b>Selected design:</b> '+esc(V.design)+'</p>':'')+'<div class="res" style="padding:4px 0"><span class="from">Your estimate</span><b id="qtot">'+money(BASE[V.plan][CUR])+'</b></div>'+
       '<label>Your name<input type="text" name="n" autocomplete="name" required value="'+esc(V.n)+'"></label>'+
       '<label>Email (we send your quotation here)<input type="email" name="e" autocomplete="email" required value="'+esc(V.e)+'"></label>'+
       '<label>Mobile number<input type="tel" name="p" inputmode="tel" autocomplete="tel" required value="'+esc(V.p)+'"></label>'+
@@ -110,7 +110,7 @@ document.body.insertAdjacentHTML('beforeend','<dialog id="qd" aria-labelledby="q
   function waLink(st,q,approve){
     var parts=['Hi Zrimat, '+(approve?'I approve this quotation — please send me the secure payment link.':'I want a free 15-min consult on this quotation.'),
       'Name: '+(V.n||'-'), 'Email: '+(V.e||'-')];
-    if(V.p) parts.push('WhatsApp: '+V.p);
+    if(V.p) parts.push('WhatsApp: '+V.p); if(V.design) parts.push('Design: '+V.design);
     parts.push('— '+q.rows.map(function(r){return r.label+': '+money(r.amount);}).join(' | '));
     parts.push('Total: '+money(q.total)+' ('+CUR+')');
     return 'https://wa.me/'+WA+'?text='+encodeURIComponent(parts.join('\n'));
@@ -153,7 +153,7 @@ document.body.insertAdjacentHTML('beforeend','<dialog id="qd" aria-labelledby="q
     if(!LAST) return; var st=LAST.st, old=btn.textContent;
     btn.disabled=true; btn.textContent='Opening secure checkout…';
     fetch('https://zrimat-quote.pareekpiyush97.workers.dev/',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'order',name:V.n,email:V.e,currency:CUR,plan:st.plan,addons:Object.keys(st.add),extra_pages:(st.qty.extra_page||0),express:!!st.express,contact:V.p})})
-      .then(function(r){return r.json();}).then(function(j){ if(!j||!j.ok||!j.order_id) throw 0; btn.disabled=false; btn.textContent=old; d.close(); new Razorpay({key:j.key_id,order_id:j.order_id,amount:j.amount,currency:j.currency,name:"Zrimat",description:"Website booking token (30%)",image:"https://zrimat.com/favicon-192.png",prefill:{name:V.n,email:V.e,contact:V.p},theme:{color:"#6D4AFF"},handler:function(){d.showModal();b.innerHTML='<div class="qb"><div class="qh"><h3 id="qt">Payment received</h3><button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">\u2715</button></div><p style="color:#444">Thank you \u2014 your booking is confirmed. The invoice is on its way to '+esc(V.e)+'.</p></div>';}}).open(); })
+      .then(function(r){return r.json();}).then(function(j){ if(!j||!j.ok||!j.order_id) throw 0; btn.disabled=false; btn.textContent=old; d.close(); new Razorpay({key:j.key_id,order_id:j.order_id,amount:j.amount,currency:j.currency,name:"Zrimat",description:"Website booking token (30%)"+(V.design?" — "+V.design:""),notes:{design:V.design||"",plan:st.plan},image:"https://zrimat.com/favicon-192.png",prefill:{name:V.n,email:V.e,contact:V.p},theme:{color:"#6D4AFF"},handler:function(){d.showModal();b.innerHTML='<div class="qb"><div class="qh"><h3 id="qt">Payment received</h3><button type="button" class="btn btn-w btn-sm" data-x aria-label="Close">\u2715</button></div><p style="color:#444">Thank you \u2014 your booking is confirmed. The invoice is on its way to '+esc(V.e)+'.</p></div>';}}).open(); })
       .catch(function(){ btn.disabled=false; btn.textContent='Payment unavailable — try again'; setTimeout(function(){btn.textContent=old;},3000); });
   }
   function pdfMoney(cur,n){ n=Math.round(n); var s=cur==='USD'?'$':cur==='EUR'?'€':'Rs. '; return s+n.toLocaleString(cur==='INR'?'en-IN':'en-US'); }
@@ -202,7 +202,9 @@ document.body.insertAdjacentHTML('beforeend','<dialog id="qd" aria-labelledby="q
 
   document.addEventListener('click', function(e){
     var q=e.target.closest('[data-quote]');
-    if(q){ form(q.getAttribute('data-quote')||V.plan||'growth'); d.showModal(); return; }
+    var ds=e.target.closest('a.sel[href*="wa.me"]'), dm=ds&&decodeURIComponent(ds.href).match(/like this one \((Growth|Starter) plan[^\n]*\n\n([^\n]+)/);
+    if(dm){ e.preventDefault(); V.design=dm[2].trim(); form(dm[1].toLowerCase()); d.showModal(); return; }
+    if(q){ V.design=''; form(q.getAttribute('data-quote')||V.plan||'growth'); d.showModal(); return; }
     if(!d.open) return;
     if(e.target===d||e.target.closest('[data-x]')) d.close();
     else if(e.target.closest('[data-pay]')) pay(e.target.closest('[data-pay]')); else if(e.target.closest('[data-dl]')) dlPDF(); else if(e.target.closest('[data-edit]')) form(V.plan);
